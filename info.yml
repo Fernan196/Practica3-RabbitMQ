@@ -1,0 +1,21 @@
+project:
+  name: 'ISII-2526-GrupoB-MariscosRecio'
+  owner: 'GrupoB'
+  teamId: 'MariscosRecio'
+  identities: {}
+  notifications:
+    email: 'alexandru.colacel@alu.uclm.es,JuanPablo.Lopez1@alu.uclm.es,Fernando.garcia24@alu.uclm.es'
+  members:
+    member1:
+      name: 'Alexandru'
+      surname: 'Colacel' 
+      githubUsername: 'AlexandruColacel'
+    member2:
+      name: 'Fernando'
+      surname: 'Garcia Navarro' 
+      githubUsername: 'Fernan196'
+    member3:
+      name: 'Juan Pablo'
+      surname: 'Lopez Muñoz' 
+      githubUsername: 'JuanUserr'
+   
